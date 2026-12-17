@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>My Profile and Favourite Colours</h2>
+    <p id="profile"></p>
+    <p id="pet"></p>
+    <p id="favcolour"></p>
+    <p id="before"></p>
+    <p id="after"></p>
+
+    <script>
+        var student = {
+            name:"Riya",
+            age : "15",
+            grade :"10",
+            hobby :"Dancing",
+            favSport: "Soccer",
+
+        }
+        var colours = ["white, black, red, green, blue"]  
+        document.getElementById("profile").innerHTML = "Name:" + student.name + " | Favourite sport:" + student["favSport"]; 
+          document.getElementById("pet").innerHTML = "Pet:" + student.pet;
+            document.getElementById("favcolour").innerHTML = "My favourite colour is" + colours[3]; 
+              document.getElementById("before").innerHTML = "Before pop:" + colours.join(" * ") + " (" + colours.length + "colours)"; 
+               document.getElementById("after").innerHTML = "After pop:" + colours.join(" * ") + " (" + colours.length + "colours)"; 
+                document.getElementById("random").innerHTML = "Random colour:" + colours [Math.floor(Math.random() * colours.length)];
+    </script>
+    
+</body>
+</html>
